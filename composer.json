@@ -1,0 +1,17 @@
+{
+  "name": "asyntai/drupal-ai-chatbot",
+  "description": "Asyntai - AI Chatbot for Drupal",
+  "type": "drupal-module",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Asyntai",
+      "email": "hello@asyntai.com"
+    }
+  ],
+  "require": {
+    "drupal/core": "^10 || ^11"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}

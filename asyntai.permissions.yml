@@ -1,0 +1,4 @@
+administer asyntai:
+  title: 'Administer Asyntai AI Chatbot'
+  description: 'Configure Asyntai chatbot settings'
+  restrict access: true

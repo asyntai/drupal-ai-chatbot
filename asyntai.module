@@ -1,0 +1,59 @@
+<?php
+
+/**
+ * @file
+ * Asyntai AI Chatbot module.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_help().
+ */
+function asyntai_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    case 'help.page.asyntai':
+      $output = '<h3>' . t('About') . '</h3>';
+      $output .= '<p>' . t('Asyntai adds an AI chatbot to your Drupal site. It provides instant answers to visitors according to your instructions/knowledge base.') . '</p>';
+      $output .= '<h3>' . t('Configuration') . '</h3>';
+      $output .= '<p>' . t('Go to Configuration > Services > Asyntai AI Chatbot to connect your Asyntai account.') . '</p>';
+      return $output;
+  }
+}
+
+/**
+ * Implements hook_page_attachments().
+ */
+function asyntai_page_attachments(array &$attachments) {
+  // Don't add widget on admin pages
+  if (\Drupal::service('router.admin_context')->isAdminRoute()) {
+    return;
+  }
+
+  $config = \Drupal::config('asyntai.settings');
+  $site_id = trim((string) $config->get('site_id'));
+
+  if ($site_id === '') {
+    return;
+  }
+
+  $script_url = trim((string) $config->get('script_url'));
+  if ($script_url === '') {
+    $script_url = 'https://asyntai.com/static/js/chat-widget.js';
+  }
+
+  // Add the widget script
+  $attachments['#attached']['html_head'][] = [
+    [
+      '#type' => 'html_tag',
+      '#tag' => 'script',
+      '#attributes' => [
+        'src' => $script_url,
+        'async' => TRUE,
+        'defer' => TRUE,
+        'data-asyntai-id' => $site_id,
+      ],
+    ],
+    'asyntai_widget',
+  ];
+}

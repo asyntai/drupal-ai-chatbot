@@ -1,0 +1,23 @@
+asyntai.settings:
+  path: '/admin/config/services/asyntai'
+  defaults:
+    _form: 'Drupal\asyntai\Form\SettingsForm'
+    _title: 'Asyntai AI Chatbot'
+  requirements:
+    _permission: 'administer asyntai'
+
+asyntai.api.save:
+  path: '/asyntai/api/save'
+  defaults:
+    _controller: 'Drupal\asyntai\Controller\ApiController::save'
+  methods: [POST]
+  requirements:
+    _permission: 'administer asyntai'
+
+asyntai.api.reset:
+  path: '/asyntai/api/reset'
+  defaults:
+    _controller: 'Drupal\asyntai\Controller\ApiController::reset'
+  methods: [POST]
+  requirements:
+    _permission: 'administer asyntai'

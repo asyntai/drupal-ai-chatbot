@@ -1,0 +1,6 @@
+asyntai.settings:
+  title: 'Asyntai AI Chatbot'
+  description: 'Configure Asyntai AI chatbot settings'
+  route_name: asyntai.settings
+  parent: system.admin_config_services
+  weight: 10

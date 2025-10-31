@@ -1,0 +1,10 @@
+name: 'Asyntai - AI Chatbot'
+description: 'AI assistant / chatbot – Provides instant answers to your website visitors'
+type: module
+core_version_requirement: ^10 || ^11
+package: 'Chat'
+configure: asyntai.settings
+
+# Information
+version: '1.0.0'
+project: 'asyntai'

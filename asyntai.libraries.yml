@@ -1,0 +1,10 @@
+admin:
+  version: 1.0.0
+  js:
+    js/admin.js: {}
+  css:
+    theme:
+      css/admin.css: {}
+  dependencies:
+    - core/drupalSettings
+    - core/drupal

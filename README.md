@@ -46,7 +46,7 @@ Once connected, you can manage your chatbot settings, review chat logs, and cust
 
 ## Requirements
 
-- Drupal 10.0 or higher
+- Drupal 10.0 or higher (you can still use Asyntai even without the plugin via manually inserting JavaScript snippet from [asyntai.com/dashboard](https://asyntai.com/dashboard))
 - PHP 8.1 or higher
 - Backend admin access for configuration
 
@@ -61,3 +61,4 @@ Email us at hello@asyntai.com or try our chatbot directly at [asyntai.com/](http
 ![Asyntai AI chatbot 3](https://asyntai.com/static/images/ai-chatbot-for-websites-3.png)
 ![Asyntai AI chatbot 4](https://asyntai.com/static/images/ai-chatbot-for-websites-4.png)
 ![Asyntai AI chatbot 5](https://asyntai.com/static/images/ai-chatbot-for-websites-5.png)
+
